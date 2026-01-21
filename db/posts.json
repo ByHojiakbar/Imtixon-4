@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "post_title": "Amazing story to read",
+    "post_description": "This book will change your mindset",
+    "createdAt": "1/18/2026, 10:12:05 AM",
+    "userID": 1
+  },
+  {
+    "id": 2,
+    "post_title": "Top novel of the year",
+    "post_description": "Highly recommended for everyone",
+    "createdAt": "1/19/2026, 6:45:33 PM",
+    "userID": 1
+  },
+  {
+    "id": 3,
+    "post_title": "Must-read book",
+    "post_description": "A very interesting and inspiring book",
+    "createdAt": "1/21/2026, 9:05:18 AM",
+    "userID": 2
+  },
+  {
+    "id": 4,
+    "post_title": "User feedback",
+    "post_description": "Great content and useful information",
+    "createdAt": "1/22/2026, 2:30:49 PM",
+    "userID": 3
+  }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "firstname": "Hojiakbar",
+        "lastname": "Norqulov",
+        "email": "hojiakbar@gmail.com",
+        "password": "$2b$10$W1qv0scpgvDvYHZdtEmkYOirCDf7QwFviZe5FUVL4bscva85akWKq",
+        "createdAt": "1/18/2026, 11:22:10 AM"
+    },
+    {
+        "id": 2,
+        "firstname": "Hojiakbar",
+        "lastname": "Norqulov",
+        "email": "hojiakbar@gmail.com",
+        "password": "$2b$10$TCK.9vRwWDIK8LGlBUeNWe96PWF3P/0ec3HXFabaAxq/eQB0gxrFC",
+        "createdAt": "1/19/2026, 4:08:55 PM"
+    },
+    {
+        "id": 3,
+        "firstname": "Hojiakbar",
+        "lastname": "Norqulov",
+        "email": "hojiakbar@gmail.com",
+        "password": "$2b$10$.UQtizOzXW3w6227XdK7GOFrUNA7Oet2ixHQouszZj/6HDQDYSf9m",
+        "createdAt": "1/21/2026, 9:35:42 AM"
+    }
+]
